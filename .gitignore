@@ -1,0 +1,5 @@
+CharacterMoves.json
+MyMoves.json
+__pycache__/
+*.tmp
+*.bak
