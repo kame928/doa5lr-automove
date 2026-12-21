@@ -8,6 +8,15 @@ It ships with a bundled move library covering all 36 characters
 (4,025 moves: holds, throws, strikes, and other actions such as appeals),
 which you can filter by category and run with one click.
 
+## Download
+
+Download the latest zip from the
+[Releases page](https://github.com/kame928/doa5lr-automove/releases/latest)
+(`doa5lr-automove-v1.0.0.zip` for v1.0.0), extract it, and run
+`AutoMove.pyw`. No installer is needed. If you already have a folder from
+an earlier version, see "Updating an existing folder" below before
+overwriting anything, and keep your `CharacterMoves.json`.
+
 ## Requirements
 
 - Windows
